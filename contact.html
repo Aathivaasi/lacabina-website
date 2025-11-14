@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — La'Cabina Café</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a81368914c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">La'Cabina <span class="accent">Café</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="hero hero-small">
+  <div class="hero-content container">
+    <h1>Contact</h1>
+    <p>We'd love to hear from you — questions, events, or collaborations.</p>
+  </div>
+</section>
+
+<main class="section container">
+  <div class="split">
+    <div>
+      <h3>Visit Us</h3>
+      <p>123 Cabina Street, Kuala Lumpur</p>
+      <p><strong>Hours:</strong> Mon-Sun 8:00 AM — 9:00 PM</p>
+      <p><strong>Phone:</strong> +60 12-345 6789</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+
+      <h3>Map</h3>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.123456789012!2d101.68685431500000!3d3.13900321500000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc4b3b4d12345%3A0xabcdef1234567890!2sKuala%20Lumpur!5e0!3m2!1sen!2smy!4v1600000000000!5m2!1sen!2smy"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <div>
+      <h3>Send a Message</h3>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@domain.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required placeholder="Tell us about your request..."></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </div>
+        <div id="formMsg" class="form-msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="brand-block">
+      <a class="brand" href="index.html">La'Cabina <span class="accent">Café</span></a>
+    </div>
+    <nav class="footer-nav">
+      <a href="menu.html">Menu</a>
+    </nav>
+  </div>
+  <div class="copyright container">
+    <small>© <span id="year5"></span> La'Cabina Café</small>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
